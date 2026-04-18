@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrandBuzz | Creative Agency</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">Brand<span>Buzz</span></div>
+            
+            <div class="menu-icon" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </div>
+
+            <ul class="nav-links" id="navLinks">
+                <div class="close-icon" onclick="toggleMenu()">
+                    <i class="fas fa-times"></i>
+                </div>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#solutions">Solutions</a></li>
+                <li><a href="#agency">Agency</a></li>
+                <li><a href="#contact" class="nav-btn">Get Started</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="badge">Creative Agency</span>
+            <h1>We create <span>solutions</span> for your business</h1>
+            <p>Our team keeps a keen eye on emerging trends and technologies to ensure your marketing campaigns remain cutting-edge.</p>
+            <div class="hero-btns">
+                <button class="btn-primary">Get Started</button>
+                <button class="btn-secondary"><i class="fas fa-play-circle"></i> Explore more</button>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="./meeting-BeTUVo0x.png" alt="Hero">
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <div class="section-header">
+            <p>What We Offer</p>
+            <h2>We Provide The Best Services</h2>
+        </div>
+        <div class="service-grid">
+            <div class="service-card">
+                <div class="s-icon orange"><i class="fas fa-search"></i></div>
+                <h3>SEO/SEM</h3>
+                <p>Increase your visibility and rank higher on search engines.</p>
+            </div>
+            <div class="service-card">
+                <div class="s-icon green"><i class="fas fa-bullhorn"></i></div>
+                <h3>Marketing</h3>
+                <p>Digital marketing strategies that actually convert.</p>
+            </div>
+            <div class="service-card">
+                <div class="s-icon purple"><i class="fas fa-envelope"></i></div>
+                <h3>Viral Campaign</h3>
+                <p>Content that spreads like wildfire across platforms.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="solutions" id="solutions">
+        <div class="sol-image">
+            <img src="./qqp11o0pmin.png" alt="Work">
+        </div>
+        <div class="sol-content">
+            <h2>Simple <span>Solutions!</span></h2>
+            <p>We understand that no two businesses are alike. That's why we take the time to understand your unique needs.</p>
+            <ul class="step-list">
+                <li><div class="num">1</div> <div><strong>Contact us</strong><br>Reach out for a free audit.</div></li>
+                <li><div class="num">2</div> <div><strong>Consult</strong><br>We plan the perfect strategy.</div></li>
+                <li><div class="num">3</div> <div><strong>Place order</strong><br>Start your growth journey.</div></li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <div class="section-header">
+            <p>Testimonials</p>
+            <h2>What <span>Clients</span> Say!</h2>
+        </div>
+        <div class="testimonial-grid">
+            <div class="t-card">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p>"Amazing results! Our traffic increased by 200% in 3 months."</p>
+                <h4>Sarah Jenkins</h4>
+            </div>
+            <div class="t-card">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p>"The team is very professional and easy to work with."</p>
+                <h4>John Doe</h4>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-top">
+            <div class="footer-about">
+                <div class="logo">Brand<span>Buzz</span></div>
+                <p>Transforming ideas into digital reality.</p>
+                <div class="socials">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Team</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Privacy</a></li>
+                    <li><a href="#">Terms</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 BrandBuzz. Built with ❤️ for your business.</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const navLinks = document.getElementById("navLinks");
+            navLinks.classList.toggle("active");
+        }
+    </script>
+</body>
+</html>
